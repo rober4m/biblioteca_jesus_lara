@@ -1,0 +1,11 @@
+[server]
+enableStaticServing = true
+
+[theme]
+font = "Rethink Sans"
+
+[[theme.fontFaces]]
+family = "Rethink Sans"
+url = "app/static/RethinkSans-VariableFont_wght.ttf"
+weight = "400 800"
+style = "normal"

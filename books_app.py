@@ -9,7 +9,7 @@ root = Path(__file__).resolve().parent
 logo = root /'src'/'img'/'banner_biblio_2.png'
 # Main 
 st.image(logo, width=700)  
-st.title('Biblioteca Municipal de Cochabamba')
+st.header('Biblioteca Municipal de Cochabamba')
 st.markdown('Catálogo en línea · busca por autor or título 📚')
 
 
