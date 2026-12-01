@@ -1,7 +1,7 @@
 name: Keep app awake
 on:
   schedule:
-    - cron: "0 */8 * * *"     # every 8 hours, inside the 12-hour limit
+    - cron: "25 * * * *"     
   workflow_dispatch:           # lets you run it by hand
 jobs:
   ping:
