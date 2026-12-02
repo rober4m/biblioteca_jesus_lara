@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 
-URL = "https://bibliteca-jesuslara-rbr.streamlit.app"
+URL = "https://biblioteca-jesuslara-rbr.streamlit.app"
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
